@@ -13,7 +13,7 @@ own Docker image.
    agent with Docker available to the Jenkins user.
 2. Create a Pipeline job using **Pipeline script from SCM**, select this
    repository, and set the script path to
-   `multi-stage-multi-agent-enhanced/Jenkinsfile`.
+   `Jenkins-Zero-To-Hero-main/multi-stage-multi-agent-enhanced/Jenkinsfile`.
 3. Run the job and check the console output for `Hello, World from Maven!` and
    `Hello, World from Python!`. The agent needs access to pull the Docker images
    and download Maven dependencies.
