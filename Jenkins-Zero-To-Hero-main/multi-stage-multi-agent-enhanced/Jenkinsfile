@@ -7,10 +7,6 @@ pipeline {
       }
       steps {
         sh 'mvn --version'
-        dir('Jenkins-Zero-To-Hero-main/multi-stage-multi-agent-enhanced/hello-world') {
-          sh 'mvn -B -ntp clean package'
-          sh 'java -cp target/hello-world-1.0-SNAPSHOT.jar example.HelloWorld'
-        }
       }
     }
     stage('Front-end') {
